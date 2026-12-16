@@ -1,0 +1,6 @@
+{
+  "name": "ميزون لوفان — مخبز باريسي حرفي",
+  "description": "مخبز باريسي بالخميرة الطبيعية مع رحلة سينمائية تفاعلية ومتجر إلكتروني متكامل بالأسعار المصرية وخيارات الدفع المحلية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
